@@ -45,7 +45,7 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
       </section>
 
       <div className="wrap pb-8">
-        <PhotoBand lang={lang} photos={["yard", "beds", "stacks", "plates"]} />
+        <PhotoBand lang={lang} photos={["yard", "beds", "gate", "plates"]} />
       </div>
 
       <section className="wrap section grid12 gap-y-10" aria-labelledby="reach-h">

@@ -36,7 +36,7 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/product
     p.category === "poles"
       ? { src: "/images/poles-stacked.webp", alt: { en: "Finished concrete poles stacked in the yard", ta: "முற்றத்தில் அடுக்கப்பட்ட முடிந்த கான்கிரீட் கம்பங்கள்" } }
       : p.slug === "rcc-base-plate"
-        ? { src: "/images/base-plates.webp", alt: { en: "RCC base plates laid out in the yard", ta: "முற்றத்தில் வைக்கப்பட்ட ஆர்சிசி அடித்தளத் தகடுகள்" } }
+        ? { src: "/images/plates-stacked.webp", alt: { en: "RCC base plates stacked in the yard, with a lorry beside them", ta: "முற்றத்தில் அடுக்கப்பட்ட ஆர்சிசி அடித்தளத் தகடுகள், அருகே ஒரு லாரி" } }
         : null;
   const related = products.filter((x) => x.category === p.category && x.slug !== p.slug).slice(0, 3);
 
@@ -100,7 +100,7 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/product
       </section>
 
       <div className="wrap pb-16">
-        <PhotoBand lang={lang} photos={p.category === "poles" ? ["cages", "beds", "stacks", "yard"] : ["plates", "yard", "cages", "beds"]} />
+        <PhotoBand lang={lang} photos={p.category === "poles" ? ["beds", "crane", "gate", "yard"] : ["plates", "yard", "crane", "beds"]} />
       </div>
 
       {related.length > 0 && (

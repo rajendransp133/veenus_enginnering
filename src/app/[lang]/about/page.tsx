@@ -56,7 +56,7 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
       </section>
 
       <div className="wrap">
-        <PhotoBand lang={lang} photos={["yard", "cages", "stacks", "plates"]} />
+        <PhotoBand lang={lang} photos={["yard", "crane", "gate", "plates"]} />
       </div>
 
       <Services t={t.services} />
@@ -89,8 +89,15 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
       </section>
 
       <section className="wrap section grid12 gap-y-10 items-center" aria-labelledby="place-h">
-        {/* Photo slot left empty until an official photo of the place is available. */}
-        <div className="hidden md:block col-span-12 md:col-span-6 relative aspect-[3/2]" aria-hidden="true" />
+        <div className="col-span-12 md:col-span-6 relative aspect-[3/2] mask-taper-soft">
+          <Image
+            src="/images/yard-entrance.webp"
+            alt={lang === "ta" ? "காயம்பட்டியில் உள்ள எங்கள் வார்ப்பு முற்றத்தின் நுழைவாயில்" : "The entrance to our casting yard at Kayampatti"}
+            fill
+            sizes="(min-width: 768px) 50vw, 100vw"
+            className="object-cover"
+          />
+        </div>
         <div className="col-span-12 md:col-span-5 md:col-start-8" data-reveal>
           <h2 id="place-h" className="display h-head">{a.placeTitle}</h2>
           <p className="lead mt-8">{a.placeText}</p>

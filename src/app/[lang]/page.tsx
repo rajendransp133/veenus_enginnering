@@ -100,7 +100,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
         </div>
         <div className="mt-16">
-          <PhotoBand lang={lang} photos={["cages", "beds", "stacks", "plates"]} />
+          <PhotoBand lang={lang} photos={["crane", "beds", "gate", "plates"]} />
         </div>
       </section>
 

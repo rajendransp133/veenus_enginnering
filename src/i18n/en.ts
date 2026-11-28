@@ -35,7 +35,7 @@ export const en = {
     heading: "Figures on every pole",
     items: [
       { figure: "300 kg", caption: "Working load of our 9 m PSC pole" },
-      { figure: "2.5×", caption: "Factor of safety we test every batch to" },
+      { figure: "2.0×", caption: "Minimum factor of safety we test every batch to" },
       { figure: "1992", caption: "The year we started casting poles in Pudukkottai" },
     ],
   },
@@ -86,7 +86,7 @@ export const en = {
     parts: [
       "Every pole starts with tested steel",
       ", is poured into steel moulds",
-      ", cures under water for fourteen days",
+      ", cures under water for twenty-eight days",
       " and leaves the yard on our own lorries",
       ".",
     ],
@@ -99,8 +99,8 @@ export const en = {
     steps: [
       { name: "Steel", text: "High-tensile wire and bars arrive with mill certificates. We cut and check every coil before it reaches the bed." },
       { name: "Stretching", text: "For PSC poles the wires are anchored and stretched to the design force on long-line beds, then held while the concrete goes in." },
-      { name: "Casting", text: "Machine-mixed M40 concrete is poured into steel moulds and vibrated so no air pockets remain around the steel." },
-      { name: "Curing", text: "Poles stay wet for at least fourteen days. Concrete that cures slowly is stronger and does not craze in the sun." },
+      { name: "Casting", text: "Machine-mixed concrete (M42 for PSC poles) is poured into steel moulds and vibrated so no air pockets remain around the steel." },
+      { name: "Curing", text: "Poles stay wet for twenty-eight days. Concrete that cures slowly is stronger and does not craze in the sun." },
       { name: "Testing", text: "Sample poles from each batch are loaded to their working load and beyond, and checked for cracks and deflection." },
       { name: "Dispatch", text: "Poles are loaded by crane onto our lorries and delivered to the site, with the batch test certificate." },
     ],
