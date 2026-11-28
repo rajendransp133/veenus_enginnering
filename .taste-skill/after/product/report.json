@@ -1,0 +1,594 @@
+{
+ "url": "http://localhost:3000/en/products/psc-pole-9m",
+ "at": "2026-11-28T02:22:31.529Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    0.57,
+    0.63,
+    0.52,
+    0.79,
+    0.98,
+    0.96
+   ],
+   "motion": {
+    "elements": 17,
+    "css": 1,
+    "transitions": 15,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 4780,
+     "screens": 5.7,
+     "words": 308,
+     "img": 5,
+     "video": 0,
+     "canvas": 0,
+     "svg": 7,
+     "sections": 3,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 5,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fpoles-stacked.webp&w=640&q",
+      "image?url=%2Fimages%2Fband-cages.webp&w=256&q=75",
+      "image?url=%2Fimages%2Fband-beds.webp&w=256&q=75",
+      "image?url=%2Fimages%2Fband-stacks.webp&w=256&q=7",
+      "image?url=%2Fimages%2Fband-yard.webp&w=256&q=75"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "9 M PSC POLE",
+     "words": 4,
+     "chars": 12,
+     "lines": 1,
+     "size": 41.6,
+     "vw": 10.7,
+     "font": "Jost",
+     "weight": 700,
+     "tracking": -0.03,
+     "leading": 0.92,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.92,
+     "top": 120,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "9 M PSC POLE",
+     "words": 4,
+     "lines": 1,
+     "size": 41.6,
+     "font": "Jost"
+    },
+    "headings": [
+     {
+      "text": "9 M PSC POLE",
+      "words": 4,
+      "chars": 12,
+      "lines": 1,
+      "size": 41.6,
+      "vw": 10.7,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 120,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "SPECIFICATION",
+      "words": 1,
+      "chars": 13,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1189,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "WHERE IT IS USED",
+      "words": 4,
+      "chars": 16,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 2258,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "ALSO IN THIS RANGE",
+      "words": 4,
+      "chars": 18,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3089,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "8 m PSC pole",
+      "words": 4,
+      "chars": 12,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.01,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.61,
+      "top": 3168,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "9 m RCC pole",
+      "words": 4,
+      "chars": 12,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.01,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.61,
+      "top": 3357,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "+91 96293 12994",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.58,
+      "top": 3859,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 7,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      16,
+      17,
+      18,
+      20,
+      22,
+      26,
+      33,
+      42
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Jost",
+      "size": 17,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 14.9
+     },
+     "measureChars": 42,
+     "max": {
+      "size": 41.6,
+      "vw": 10.7,
+      "font": "Jost",
+      "text": "9 m PSC pole"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.06,
+     "centerShare": 0.02,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#fbf8f7",
+     "bodyBgHsl": {
+      "h": 15,
+      "s": 0.33,
+      "l": 0.98
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#f4eeed",
+       "top": 1870,
+       "hsl": {
+        "h": 9,
+        "s": 0.24,
+        "l": 0.94
+       }
+      },
+      {
+       "color": "#1c1819",
+       "top": 3570,
+       "hsl": {
+        "h": 345,
+        "s": 0.08,
+        "l": 0.1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#262223",
+       "share": 0.54
+      },
+      {
+       "color": "#fbf8f7",
+       "share": 0.38
+      },
+      {
+       "color": "#5f5759",
+       "share": 0.06
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.01
+      },
+      {
+       "color": "#f0606f",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#262223",
+      "hsl": {
+       "h": 345,
+       "s": 0.06,
+       "l": 0.14
+      },
+      "fg": "#fbf8f7"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 2,
+     "radius": 0,
+     "height": 52,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "Get a quote for this"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 1,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.26
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": false,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "jost",
+     "jost fallback",
+     "noto sans tamil"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 4780,
+    "margins": {
+     "left": 16,
+     "right": 16
+    },
+    "sections": [
+     {
+      "sel": "section.wrap.page-head",
+      "tag": "section",
+      "top": 72,
+      "height": 1077,
+      "words": 77,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "9 m PSC pole",
+       "size": 42,
+       "tag": "h1"
+      },
+      "left": 16,
+      "right": 17,
+      "textLeft": 16,
+      "textRight": 17,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.col-span-12.md:col-span-7",
+      "tag": "div",
+      "top": 1189,
+      "height": 634,
+      "words": 53,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 16,
+      "right": 24,
+      "textLeft": 16,
+      "textRight": 24,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.col-span-12.md:col-span-4",
+      "tag": "div",
+      "top": 1870,
+      "height": 592,
+      "words": 27,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Where it is used",
+       "size": 33,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 28,
+      "textLeft": 16,
+      "textRight": 28,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.wrap.pb-16",
+      "tag": "div",
+      "top": 2503,
+      "height": 547,
+      "words": 0,
+      "media": 4,
+      "middle": 8,
+      "heading": null,
+      "left": 16,
+      "right": 16,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.wrap.section",
+      "tag": "section",
+      "top": 3049,
+      "height": 521,
+      "words": 48,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Also in this range",
+       "size": 33,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 39,
+      "textLeft": 16,
+      "textRight": 39,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.footer",
+      "tag": "footer",
+      "top": 3570,
+      "height": 1210,
+      "words": 102,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "+91 96293 12994",
+       "size": 26,
+       "tag": "a"
+      },
+      "left": 16,
+      "right": 23,
+      "textLeft": 16,
+      "textRight": 23,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "9 M PSC POLE",
+      "size": 42,
+      "top": 120,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 16,
+      "n": 5
+     }
+    ],
+    "leftBlocks": 5,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [],
+ "images": [
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "D:\\venus_landing_site\\.taste-skill\\after\\product\\mobile-fold.jpg",
+   "pages": [
+    "D:\\venus_landing_site\\.taste-skill\\after\\product\\mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

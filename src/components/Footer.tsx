@@ -3,6 +3,7 @@ import type { Dict, Locale } from "@/i18n";
 import { site, whatsappLink } from "@/config/site";
 import { href } from "@/lib/paths";
 import { Logo } from "./Logo";
+import { NewTabHint } from "./NewTabHint";
 
 export function Footer({ lang, t, nav }: { lang: Locale; t: Dict["footer"]; nav: Dict["nav"] }) {
   const year = new Date().getFullYear();
@@ -28,6 +29,7 @@ export function Footer({ lang, t, nav }: { lang: Locale; t: Dict["footer"]; nav:
             <a href={`tel:${site.phoneE164}`} className="footer-phone">{site.phoneDisplay}</a>
             <a href={whatsappLink(wa)} className="btn btn-light" target="_blank" rel="noopener">
               {t.whatsapp}
+              <NewTabHint lang={lang} />
             </a>
           </div>
           <p className="footer-text mt-4">

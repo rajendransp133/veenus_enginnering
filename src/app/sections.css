@@ -475,6 +475,13 @@
 .field [aria-invalid="true"] {
   border-left: 4px solid var(--t4);
 }
+.field-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: var(--step-small);
+  font-weight: 500;
+  color: var(--on-night);
+}
 .field-err {
   display: block;
   margin-top: 4px;
@@ -558,8 +565,12 @@
   list-style: none;
   padding: 0;
   display: grid;
-  gap: 10px;
+  gap: 0;
   font-size: var(--step-body);
+}
+.footer-list a {
+  display: inline-block;
+  padding-block: 5px;
 }
 .footer-list a,
 .footer-text a {
@@ -870,4 +881,66 @@
   filter: grayscale(0.4) contrast(1.05);
 }
 
+}
+
+@media (max-width: 899.98px) {
+  .detail-stage {
+    clip-path: none;
+  }
+  /* Single-column about band: a landscape photo instead of one taller than the screen */
+  .about-photo {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+/* ─── Phone composition (desktop untouched) ─── */
+@media (max-width: 599px) {
+  /* Hero: a shorter photo so the headline, lead and "Get a quote" all land on the first screen */
+  .hero-media {
+    height: clamp(220px, 34svh, 340px);
+  }
+  .hero-card {
+    padding: 28px 20px 36px;
+  }
+  .hero-lead {
+    margin-top: 20px;
+  }
+  .hero-actions {
+    margin-top: 28px;
+  }
+
+  /* About band runs edge to edge so its heading has room to stay on two lines */
+  .about-panel {
+    margin-inline: 0;
+    padding: 36px var(--gutter);
+  }
+  .about-heading {
+    font-size: clamp(1.6rem, 7vw, 2rem);
+  }
+  [lang="ta"] .about-heading {
+    font-size: clamp(1.3rem, 5.6vw, 1.6rem);
+  }
+
+  /* Product drawing: a fixed, modest stage instead of a pole taller than the screen */
+  .detail-stage {
+    aspect-ratio: auto;
+    height: 340px;
+    padding: 28px 24px;
+    overflow: hidden;
+  }
+  .detail-stage > svg,
+  .detail-stage > div,
+  .detail-stage > div svg {
+    height: 284px;
+    width: 100%;
+  }
+
+  /* Footer: company links in two columns, and room under the base line for the WhatsApp button */
+  .footer-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 16px;
+  }
+  .footer-base {
+    padding-bottom: 64px;
+  }
 }

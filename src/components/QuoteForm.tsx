@@ -1,6 +1,7 @@
 "use client";
 
-import { useActionState, useRef } from "react";
+import { useActionState, useEffect, useRef, type FormEvent } from "react";
+import { NewTabHint } from "./NewTabHint";
 import { sendQuote, type QuoteState } from "@/app/actions/quote";
 import type { Dict, Locale } from "@/i18n";
 import { site, whatsappLink } from "@/config/site";
@@ -37,8 +38,32 @@ export function QuoteForm({
     ].join("\n");
   };
 
+  // Mirrors the server rules in app/actions/quote.ts, used only to clear an error once it is fixed.
+  const isFixed = (name: string, value: string) => {
+    const x = value.trim();
+    if (name === "name") return x.length >= 2;
+    if (name === "phone") return /^[6-9]\d{9}$/.test(x.replace(/[\s()-]/g, "").replace(/^(\+91|0)/, ""));
+    if (name === "product") return x.length > 0;
+    return true;
+  };
+  const clearFixedError = (e: FormEvent<HTMLFormElement>) => {
+    const el = e.target as HTMLInputElement;
+    if (el.getAttribute("aria-invalid") !== "true" || !isFixed(el.name, el.value)) return;
+    el.setAttribute("aria-invalid", "false");
+    const id = el.getAttribute("aria-describedby");
+    if (id) document.getElementById(id)?.setAttribute("hidden", "");
+    el.removeAttribute("aria-describedby");
+  };
+
   const v = state.values ?? {};
   const err = state.status === "invalid" ? state.fields ?? {} : {};
+
+  // After a failed submit the form remounts; put focus on the first field that needs fixing
+  // so keyboard and screen-reader users land on the problem instead of the top of the page.
+  useEffect(() => {
+    if (state.status !== "invalid") return;
+    formRef.current?.querySelector<HTMLElement>('[aria-invalid="true"]')?.focus();
+  }, [state]);
 
   return (
     <div className="quote" id="quote">
@@ -59,6 +84,8 @@ export function QuoteForm({
             action={action}
             className="quote-form"
             noValidate
+            onInput={clearFixedError}
+            onChange={clearFixedError}
             // Remount with the returned values so every field (selects included) keeps what was typed
             key={JSON.stringify(state.values ?? {})}
           >
@@ -71,39 +98,39 @@ export function QuoteForm({
             </div>
 
             <label className="field">
-              <span className="sr-only">{t.name}</span>
-              <input name="name" required autoComplete="name" defaultValue={v.name} placeholder={t.name} aria-invalid={!!err.name} />
-              {err.name && <span className="field-err">{t.errors.name}</span>}
+              <span className="field-label">{t.name}</span>
+              <input name="name" required autoComplete="name" defaultValue={v.name} aria-invalid={!!err.name} aria-describedby={err.name ? "err-name" : undefined} />
+              {err.name && <span id="err-name" className="field-err">{t.errors.name}</span>}
             </label>
             <label className="field">
-              <span className="sr-only">{t.phone}</span>
-              <input name="phone" required type="tel" inputMode="tel" autoComplete="tel" defaultValue={v.phone} placeholder={t.phone} aria-invalid={!!err.phone} />
-              {err.phone && <span className="field-err">{t.errors.phone}</span>}
+              <span className="field-label">{t.phone}</span>
+              <input name="phone" required type="tel" inputMode="tel" autoComplete="tel" defaultValue={v.phone} aria-invalid={!!err.phone} aria-describedby={err.phone ? "err-phone" : undefined} />
+              {err.phone && <span id="err-phone" className="field-err">{t.errors.phone}</span>}
             </label>
             <label className="field">
-              <span className="sr-only">{t.product}</span>
-              <select name="product" required defaultValue={v.product ?? initialProduct} aria-invalid={!!err.product}>
+              <span className="field-label">{t.product}</span>
+              <select name="product" required defaultValue={v.product ?? initialProduct} aria-invalid={!!err.product} aria-describedby={err.product ? "err-product" : undefined}>
                 <option value="" disabled>{t.productPlaceholder}</option>
                 {options.map((o) => (
                   <option key={o.slug} value={o.slug}>{o.name}</option>
                 ))}
                 <option value="other">{t.other}</option>
               </select>
-              {err.product && <span className="field-err">{t.errors.product}</span>}
+              {err.product && <span id="err-product" className="field-err">{t.errors.product}</span>}
             </label>
             <div className="field-row">
               <label className="field">
-                <span className="sr-only">{t.quantity}</span>
-                <input name="quantity" defaultValue={v.quantity} placeholder={t.quantity} />
+                <span className="field-label">{t.quantity}</span>
+                <input name="quantity" defaultValue={v.quantity} />
               </label>
               <label className="field">
-                <span className="sr-only">{t.place}</span>
-                <input name="place" autoComplete="address-level2" defaultValue={v.place} placeholder={t.place} />
+                <span className="field-label">{t.place}</span>
+                <input name="place" autoComplete="address-level2" defaultValue={v.place} />
               </label>
             </div>
             <label className="field">
-              <span className="sr-only">{t.message}</span>
-              <textarea name="message" rows={2} defaultValue={v.message} placeholder={t.message} />
+              <span className="field-label">{t.message}</span>
+              <textarea name="message" rows={2} defaultValue={v.message} />
             </label>
 
             <button type="submit" className="quote-submit" disabled={pending}>
@@ -123,6 +150,7 @@ export function QuoteForm({
                   rel="noopener"
                 >
                   {t.whatsappInstead}
+                  <NewTabHint lang={lang} />
                 </a>
               </p>
             )}

@@ -1,0 +1,603 @@
+{
+ "url": "http://localhost:3000/en/products",
+ "at": "2026-11-28T02:17:50.435Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 5,
+   "filled": [
+    0.68,
+    0.73,
+    0.8,
+    0.97,
+    1
+   ],
+   "motion": {
+    "elements": 12,
+    "css": 0,
+    "transitions": 11,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 3477,
+     "screens": 4.1,
+     "words": 257,
+     "img": 4,
+     "video": 0,
+     "canvas": 0,
+     "svg": 9,
+     "sections": 3,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 4,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fband-stacks.webp&w=256&q=7",
+      "image?url=%2Fimages%2Fband-plates.webp&w=256&q=7",
+      "image?url=%2Fimages%2Fband-cages.webp&w=256&q=75",
+      "image?url=%2Fimages%2Fband-beds.webp&w=256&q=75"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "PRODUCTS",
+     "words": 1,
+     "chars": 8,
+     "lines": 1,
+     "size": 41.6,
+     "vw": 10.7,
+     "font": "Jost",
+     "weight": 700,
+     "tracking": -0.03,
+     "leading": 0.92,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.92,
+     "top": 120,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "PRODUCTS",
+     "words": 1,
+     "lines": 1,
+     "size": 41.6,
+     "font": "Jost"
+    },
+    "headings": [
+     {
+      "text": "PRODUCTS",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 41.6,
+      "vw": 10.7,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 120,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "ELECTRIC POLES",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1050,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "9 m PSC pole",
+      "words": 4,
+      "chars": 12,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.01,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.61,
+      "top": 1128,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "8 m PSC pole",
+      "words": 4,
+      "chars": 12,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.01,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.61,
+      "top": 1292,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "9 m RCC pole",
+      "words": 4,
+      "chars": 12,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.01,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.61,
+      "top": 1481,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "BASE PLATES & FENCING POSTS",
+      "words": 5,
+      "chars": 27,
+      "lines": 2,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1734,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "RCC base plate",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.01,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.61,
+      "top": 1843,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Concrete fencing post",
+      "words": 3,
+      "chars": 21,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.01,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.61,
+      "top": 2032,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "+91 96293 12994",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.58,
+      "top": 2549,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      16,
+      17,
+      20,
+      22,
+      26,
+      33,
+      42
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "Jost",
+      "size": 17,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 13.7
+     },
+     "measureChars": 35,
+     "max": {
+      "size": 41.6,
+      "vw": 10.7,
+      "font": "Jost",
+      "text": "Products"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.06,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#fbf8f7",
+     "bodyBgHsl": {
+      "h": 15,
+      "s": 0.33,
+      "l": 0.98
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#1c1819",
+       "top": 2260,
+       "hsl": {
+        "h": 345,
+        "s": 0.08,
+        "l": 0.1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#fbf8f7",
+       "share": 0.51
+      },
+      {
+       "color": "#262223",
+       "share": 0.48
+      },
+      {
+       "color": "#f0606f",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#f4eeed",
+      "hsl": {
+       "h": 9,
+       "s": 0.24,
+       "l": 0.94
+      },
+      "fg": "#262223"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 4,
+     "inHero": 3,
+     "radius": 0,
+     "height": 46,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "Electric poles",
+      "Base plates & fencing posts"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.12
+     },
+     {
+      "type": "img",
+      "ratio": 0.12
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": false,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "jost",
+     "jost fallback",
+     "noto sans tamil",
+     "__nextjs-geist"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 3477,
+    "margins": {
+     "left": 16,
+     "right": 16
+    },
+    "sections": [
+     {
+      "sel": "section.wrap.page-head",
+      "tag": "section",
+      "top": 72,
+      "height": 399,
+      "words": 35,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Products",
+       "size": 42,
+       "tag": "h1"
+      },
+      "left": 16,
+      "right": 29,
+      "textLeft": 16,
+      "textRight": 29,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.wrap.pb-24",
+      "tag": "div",
+      "top": 471,
+      "height": 579,
+      "words": 0,
+      "media": 4,
+      "middle": 8,
+      "heading": null,
+      "left": 16,
+      "right": 16,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#poles.wrap.pb-20",
+      "tag": "section",
+      "top": 1050,
+      "height": 684,
+      "words": 65,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "9 m PSC pole",
+       "size": 22,
+       "tag": "h3"
+      },
+      "left": 32,
+      "right": 51,
+      "textLeft": 44,
+      "textRight": 51,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#precast.wrap.pb-20",
+      "tag": "section",
+      "top": 1734,
+      "height": 526,
+      "words": 47,
+      "media": 0,
+      "middle": 3,
+      "heading": {
+       "text": "RCC base plate",
+       "size": 22,
+       "tag": "h3"
+      },
+      "left": 32,
+      "right": 34,
+      "textLeft": 44,
+      "textRight": 34,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.footer",
+      "tag": "footer",
+      "top": 2260,
+      "height": 1217,
+      "words": 102,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "+91 96293 12994",
+       "size": 26,
+       "tag": "a"
+      },
+      "left": 16,
+      "right": 23,
+      "textLeft": 16,
+      "textRight": 23,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "PRODUCTS",
+      "size": 42,
+      "top": 120,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 16,
+      "n": 4
+     }
+    ],
+    "leftBlocks": 4,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [],
+ "images": [
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "D:\\venus_landing_site\\.taste-skill\\before\\products\\mobile-fold.jpg",
+   "pages": [
+    "D:\\venus_landing_site\\.taste-skill\\before\\products\\mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

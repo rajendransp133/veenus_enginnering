@@ -1,0 +1,525 @@
+{
+ "url": "http://localhost:3000/en/products/psc-pole-9m",
+ "at": "2026-11-28T02:26:41.663Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 4,
+   "filled": [
+    0.47,
+    0.43,
+    0.55,
+    0.92
+   ],
+   "motion": {
+    "elements": 17,
+    "css": 1,
+    "transitions": 15,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 3767,
+     "screens": 3.7,
+     "words": 311,
+     "img": 5,
+     "video": 0,
+     "canvas": 0,
+     "svg": 7,
+     "sections": 3,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 5,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fpoles-stacked.webp&w=828&q",
+      "image?url=%2Fimages%2Fband-cages.webp&w=384&q=75",
+      "image?url=%2Fimages%2Fband-beds.webp&w=384&q=75",
+      "image?url=%2Fimages%2Fband-stacks.webp&w=384&q=7",
+      "image?url=%2Fimages%2Fband-yard.webp&w=384&q=75"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "9 M PSC POLE",
+     "words": 4,
+     "chars": 12,
+     "lines": 1,
+     "size": 56.2,
+     "vw": 7.3,
+     "font": "Jost",
+     "weight": 700,
+     "tracking": -0.03,
+     "leading": 0.92,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.68,
+     "top": 126,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "9 M PSC POLE",
+     "words": 4,
+     "lines": 1,
+     "size": 56.2,
+     "font": "Jost"
+    },
+    "headings": [
+     {
+      "text": "9 M PSC POLE",
+      "words": 4,
+      "chars": 12,
+      "lines": 1,
+      "size": 56.2,
+      "vw": 7.3,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.68,
+      "top": 126,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "SPECIFICATION",
+      "words": 1,
+      "chars": 13,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.55,
+      "top": 1272,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "WHERE IT IS USED",
+      "words": 4,
+      "chars": 16,
+      "lines": 2,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.31,
+      "top": 1930,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "ALSO IN THIS RANGE",
+      "words": 4,
+      "chars": 18,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 2674,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "+91 96293 12994",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 26,
+      "vw": 3.4,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.29,
+      "top": 3394,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 5,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      18,
+      22,
+      23,
+      26,
+      45,
+      56
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "Jost",
+      "size": 17.9,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 14.9
+     },
+     "measureChars": 67,
+     "max": {
+      "size": 56.2,
+      "vw": 7.3,
+      "font": "Jost",
+      "text": "9 m PSC pole"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.06,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#fbf8f7",
+     "bodyBgHsl": {
+      "h": 15,
+      "s": 0.33,
+      "l": 0.98
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#1c1819",
+       "top": 3059,
+       "hsl": {
+        "h": 345,
+        "s": 0.08,
+        "l": 0.1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#262223",
+       "share": 0.53
+      },
+      {
+       "color": "#fbf8f7",
+       "share": 0.38
+      },
+      {
+       "color": "#5f5759",
+       "share": 0.06
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.02
+      },
+      {
+       "color": "#f0606f",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#b11e26",
+      "hsl": {
+       "h": 357,
+       "s": 0.71,
+       "l": 0.41
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 4,
+     "inHero": 3,
+     "radius": 0,
+     "height": 52,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "Get a quote",
+      "Get a quote for this"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 1,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.33
+     }
+    ],
+    "nav": {
+     "links": 3,
+     "fixed": false,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "jost",
+     "jost fallback",
+     "noto sans tamil"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 3767,
+    "margins": {
+     "left": 17,
+     "right": 17
+    },
+    "sections": [
+     {
+      "sel": "section.wrap.page-head",
+      "tag": "section",
+      "top": 72,
+      "height": 1160,
+      "words": 77,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "9 m PSC pole",
+       "size": 56,
+       "tag": "h1"
+      },
+      "left": 17,
+      "right": 116,
+      "textLeft": 17,
+      "textRight": 152,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.wrap.section",
+      "tag": "section",
+      "top": 1232,
+      "height": 1101,
+      "words": 81,
+      "media": 1,
+      "middle": 83,
+      "heading": {
+       "text": "Specification",
+       "size": 45,
+       "tag": "h2"
+      },
+      "left": 17,
+      "right": 18,
+      "textLeft": 17,
+      "textRight": 18,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.wrap.pb-16",
+      "tag": "div",
+      "top": 2333,
+      "height": 301,
+      "words": 0,
+      "media": 4,
+      "middle": 8,
+      "heading": null,
+      "left": 17,
+      "right": 17,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.wrap.section",
+      "tag": "section",
+      "top": 2634,
+      "height": 426,
+      "words": 48,
+      "media": 0,
+      "middle": 50,
+      "heading": {
+       "text": "Also in this range",
+       "size": 45,
+       "tag": "h2"
+      },
+      "left": 17,
+      "right": 53,
+      "textLeft": 17,
+      "textRight": 53,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.footer",
+      "tag": "footer",
+      "top": 3059,
+      "height": 707,
+      "words": 102,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "+91 96293 12994",
+       "size": 26,
+       "tag": "a"
+      },
+      "left": 17,
+      "right": 17,
+      "textLeft": 17,
+      "textRight": 17,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "9 M PSC POLE",
+      "size": 56,
+      "top": 126,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 17,
+      "n": 4
+     },
+     {
+      "x": 515,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 5,
+    "bodySize": 18,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [],
+ "images": [
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "D:\\venus_landing_site\\.taste-skill\\tablet\\product\\tablet-fold.jpg",
+   "pages": [
+    "D:\\venus_landing_site\\.taste-skill\\tablet\\product\\tablet-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

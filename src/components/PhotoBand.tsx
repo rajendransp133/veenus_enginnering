@@ -13,15 +13,16 @@ const PHOTOS = {
 
 export type PhotoKey = keyof typeof PHOTOS;
 
-export function PhotoBand({ lang, photos }: { lang: Locale; photos: PhotoKey[] }) {
+// `eager`: the band sits on the first screen (products page), so its first photo is the LCP image.
+export function PhotoBand({ lang, photos, eager = false }: { lang: Locale; photos: PhotoKey[]; eager?: boolean }) {
   return (
     <div className="photo-band" data-reveal>
-      {photos.map((k) => {
+      {photos.map((k, i) => {
         const p = PHOTOS[k];
         return (
           <figure key={k} className="photo-band-item">
             <div className="photo-band-img mask-taper-soft">
-              <Image src={p.src} alt={p[lang]} fill sizes="(min-width: 900px) 25vw, 50vw" className="object-cover" />
+              <Image src={p.src} alt={p[lang]} fill sizes="(min-width: 900px) 25vw, 50vw" loading={eager && i < 2 ? "eager" : "lazy"} className="object-cover" />
             </div>
           </figure>
         );

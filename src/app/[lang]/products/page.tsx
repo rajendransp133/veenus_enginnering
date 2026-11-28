@@ -42,7 +42,7 @@ export default async function ProductsPage({ params }: PageProps<"/[lang]/produc
       </section>
 
       <div className="wrap pb-24">
-        <PhotoBand lang={lang} photos={["stacks", "plates", "cages", "beds"]} />
+        <PhotoBand lang={lang} photos={["stacks", "plates", "cages", "beds"]} eager />
       </div>
 
       {ORDER.map((c) => (

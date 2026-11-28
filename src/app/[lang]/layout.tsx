@@ -54,7 +54,8 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
   const t = getDictionary(lang);
 
   return (
-    <html lang={lang} className={`${jost.variable} ${tamil.variable}`}>
+    // suppressHydrationWarning: the inline script below adds a "js" class before hydration.
+    <html lang={lang} className={`${jost.variable} ${tamil.variable}`} suppressHydrationWarning data-scroll-behavior="smooth">
       <head>
         {/* Enables entrance animations only when scripts run */}
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />

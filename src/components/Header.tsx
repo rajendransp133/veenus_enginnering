@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Dict, Locale } from "@/i18n";
 import { href } from "@/lib/paths";
 import { site } from "@/config/site";
@@ -13,6 +13,37 @@ export function Header({ lang, t }: { lang: Locale; t: Dict["nav"] }) {
   const [open, setOpen] = useState(false);
   const other: Locale = lang === "en" ? "ta" : "en";
   const switchHref = pathname.replace(/^\/(en|ta)(?=\/|$)/, `/${other}`);
+  const toggleRef = useRef<HTMLButtonElement>(null);
+
+  // Any navigation (a link, the language switch, the back button) closes the menu.
+  const [prevPath, setPrevPath] = useState(pathname);
+  if (pathname !== prevPath) {
+    setPrevPath(pathname);
+    setOpen(false);
+  }
+
+  // While open: Escape closes it and returns focus to the toggle, and the page behind does not scroll.
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setOpen(false);
+        toggleRef.current?.focus();
+      }
+    };
+    // Widening past lg hides the menu; close it so the scroll lock is released too.
+    const desktop = window.matchMedia("(min-width: 1024px)");
+    const onWide = (e: MediaQueryListEvent) => e.matches && setOpen(false);
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    document.addEventListener("keydown", onKey);
+    desktop.addEventListener("change", onWide);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      document.removeEventListener("keydown", onKey);
+      desktop.removeEventListener("change", onWide);
+    };
+  }, [open]);
 
 
   const links = [
@@ -54,13 +85,17 @@ export function Header({ lang, t }: { lang: Locale; t: Dict["nav"] }) {
             {t.quote}
           </Link>
           <button
+            ref={toggleRef}
             type="button"
-            className="btn btn-quiet lg:hidden !min-h-11 !px-4 sm:!px-5"
+            className={`menu-toggle lg:hidden ${open ? "is-open" : ""}`}
             aria-expanded={open}
             aria-controls="mobile-nav"
+            aria-label={open ? t.close : t.menu}
             onClick={() => setOpen((o) => !o)}
           >
-            {open ? t.close : t.menu}
+            <span aria-hidden="true" />
+            <span aria-hidden="true" />
+            <span aria-hidden="true" />
           </button>
         </div>
       </div>
@@ -74,7 +109,7 @@ export function Header({ lang, t }: { lang: Locale; t: Dict["nav"] }) {
         <ul className="wrap flex flex-col gap-1 pb-8 pt-2">
           {links.map((l) => (
             <li key={l.path}>
-              <Link href={href(lang, l.path)} className="display block py-2 text-[2.4rem]" onClick={() => setOpen(false)}>
+              <Link href={href(lang, l.path)} className="display block py-2 text-[1.6rem]" onClick={() => setOpen(false)}>
                 {l.label}
               </Link>
             </li>

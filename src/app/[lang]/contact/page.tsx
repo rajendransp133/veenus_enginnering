@@ -8,6 +8,7 @@ import { products } from "@/data/products";
 import { ContactForm } from "./ContactForm";
 import { QuoteForm } from "@/components/QuoteForm";
 import { PhotoBand } from "@/components/PhotoBand";
+import { NewTabHint } from "@/components/NewTabHint";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/contact">): Promise<Metadata> {
   const { lang } = await params;
@@ -63,6 +64,7 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
                 <span className="block mt-2">
                   <a href={whatsappLink(lang === "ta" ? "வணக்கம் வீனஸ் இன்ஜினியரிங் ஒர்க்ஸ்" : "Hello Veenus Engineering Works")} className="link" target="_blank" rel="noopener">
                     {t.hero.whatsapp}
+                    <NewTabHint lang={lang} />
                   </a>
                 </span>
               </dd>
@@ -93,7 +95,7 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
               src={`https://maps.google.com/maps?q=${encodeURIComponent(site.mapQuery)}&z=13&output=embed`}
             />
           </div>
-          <a href={site.mapLink} className="btn self-start" target="_blank" rel="noopener">{c.openMap}</a>
+          <a href={site.mapLink} className="btn self-start" target="_blank" rel="noopener">{c.openMap}<NewTabHint lang={lang} /></a>
         </div>
       </section>
     </>
