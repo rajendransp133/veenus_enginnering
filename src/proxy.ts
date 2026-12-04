@@ -17,5 +17,5 @@ export function proxy(request: NextRequest) {
 
 export const config = {
   // Skip Next internals, API routes, public files and metadata routes
-  matcher: ["/((?!api|_next/static|_next/image|images/|favicon.ico|sitemap.xml|robots.txt|llms.txt).*)"],
+  matcher: ["/((?!api|_next/static|_next/image|images/|favicon.ico|icon-192.png|apple-touch-icon.png|sitemap.xml|robots.txt|llms.txt).*)"],
 };

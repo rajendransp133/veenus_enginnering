@@ -44,7 +44,13 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
       alternateLocale: lang === "ta" ? "en_IN" : "ta_IN",
       images: [{ url: "/images/og.jpg", width: 1200, height: 630, alt: t.hero.captions[0] }],
     },
-    icons: { icon: "/favicon.ico" },
+    icons: {
+      icon: [
+        { url: "/favicon.ico", sizes: "any" },
+        { url: "/icon-192.png", type: "image/png", sizes: "192x192" },
+      ],
+      apple: "/apple-touch-icon.png",
+    },
   };
 }
 
